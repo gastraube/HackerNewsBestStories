@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HackerNewsBestStories.Application\HackerNewsBestStories.Application.csproj" />
+    <ProjectReference Include="..\HackerNewsBestStories.Infrastructure\HackerNewsBestStories.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
